@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="312" viewBox="0 0 1040 312" role="img" aria-labelledby="title desc">
+<title id="title">Lucas O. Simões — Coordenador Geral</title><desc id="desc">Operações, automação e desenvolvimento</desc>
+<defs>
+  <linearGradient id="bg" x1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#10152c"/><stop offset="1" stop-color="#261843"/></linearGradient>
+  <linearGradient id="line"><stop stop-color="#59f6cf"/><stop offset="1" stop-color="#af8aff"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#bda5fb" stroke-opacity=".13"/></pattern>
+  <clipPath id="clip"><rect width="1040" height="312" rx="25"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<path fill="url(#bg)" d="M0 0h1040v312H0z"/>
+<path fill="url(#grid)" d="M640 0h400v312H640z"/>
+<path d="M0 0h1040v6H0z" fill="url(#line)"/>
+<path d="M680 263h59l55-55h62m-90-115h78l48 48h83m-89 24h154" fill="none" stroke="#af8aff" stroke-width="2" opacity=".55"/>
+<g stroke="url(#line)" fill="#231d42" stroke-width="2">
+<circle cx="680" cy="263" r="5"/><circle cx="856" cy="208" r="5"/><circle cx="766" cy="93" r="5"/><circle cx="975" cy="141" r="5"/>
+<rect x="830" y="111" width="104" height="104" rx="20" transform="rotate(45 882 163)"/></g>
+<path d="m857 163 16 16 35-35" fill="none" stroke="#59f6cf" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif">
+<text x="58" y="76" fill="#59f6cf" font-size="23" font-weight="650" letter-spacing="3">COORDENADOR GERAL</text>
+<text x="54" y="158" fill="#f8f7ff" font-size="72" font-weight="750">Lucas O. Simões</text>
+<text x="58" y="220" fill="#e4d8ff" font-size="25">Operações / Automação / Desenvolvimento</text>
+</g>
+</g>
+</svg>
