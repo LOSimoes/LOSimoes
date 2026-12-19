@@ -1,94 +1,34 @@
-# 👋 Oi, sou Lucas O. Simões!
+# Oi, sou Lucas O. Simões 👋
 
-💻 **Desenvolvedor e eterno estudante focado em cultura DevOps**  
-🚀 Apaixonado por automação, infraestrutura e boas práticas de CI/CD  
+**Coordenador Geral | Automação, infraestrutura e DevOps**
 
----
+Coordeno operações industriais e gosto de transformar problemas do dia a dia em ferramentas que a equipe realmente usa. Meu foco é simplificar rotinas de produção, logística e frota, com soluções fáceis de usar e manter.
 
-## 🚀 Sobre mim
-Sou um grande apreciador da tecnologia, sempre buscando aprender novas ferramentas, testar metodologias e encontrar formas de deixar processos mais eficientes. Meu foco atual é crescer na área de DevOps, explorar novas possibilidades e contribuir para projetos inovadores.
+## Projetos em destaque
 
----
+| Projeto | O que resolve |
+| --- | --- |
+| [Frota Fornalha](https://github.com/LOSimoes/Frota_Fornalha_Checklist) | Checklist de veículos em beta, com rascunho automático, fila local e painel para o gestor. |
+| [Agente de escala de motoristas](https://github.com/LOSimoes/agente-escala-motorista) | Projeto de automação de escalas que considera disponibilidade, jornada e custo de deslocamento. |
+| [Catálogo Docker Compose](https://github.com/LOSimoes/catalogo-docker-compose) | Coleção de stacks para estudar e testar serviços em contêineres. |
 
-## 🌱 Estudando ativamente sobre:
-<div>
-  <a href="https://curso.devopspro.com.br/devops-pro/" target="_blank">
-    <img height="30" width="80" src="https://i.ibb.co/DDj4gdyV/13b020edc3d04a49977ee50f8fb2a9b6-3.png"/>
-  </a>
-</div>
+## O que estou explorando
 
----
+- **Automação operacional:** checklists digitais, ferramentas internas e organização de rotinas de frota.
+- **Infraestrutura e DevOps:** Docker, Git, CI/CD, Kubernetes e fundamentos de nuvem.
 
-## 📚 Em estudo para especializar-me:
-<div>
-  <img height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"/>
-  <img height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/ca28c779441053191ff11710fe24a9e6c23690d6/icons/ruby/ruby-plain-wordmark.svg"/>
-  <img height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg"/>
-  <img height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/ca28c779441053191ff11710fe24a9e6c23690d6/icons/go/go-original-wordmark.svg"/>
-  <img height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg"/>
-  <img height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg"/>
-</div>
+## Onde me encontrar
 
-#
+[LinkedIn](https://www.linkedin.com/in/lucasosimoes/) · [E-mail](mailto:lucasdeoliveirasimoes@hotmail.com) · [Stack Overflow](https://pt.stackoverflow.com/users/437321/lucasosimoes)
 
-🔧 Ferramentas de DevOps:
-<div><img height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker"/><img height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain.svg" alt="Kubernetes"/><img height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" alt="Terraform"/><img height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ansible/ansible-original.svg" alt="Ansible"/><img height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jenkins/jenkins-original.svg" alt="Jenkins"/><img height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="NGINX"/><img height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git"/></div>
+<details>
+<summary>Outras redes</summary>
 
----
+[Instagram](https://www.instagram.com/lucasosimoes95/) · [Discord](https://discord.gg/v28TSVBb)
 
-## 💬 Sinta-se à vontade para me perguntar sobre:
-💡 DevOps, Automação, CI/CD 
-
----
-
-## 🔍 Buscando:
-🔗 Oportunidades de trabalho e colaboração em projetos de tecnologia!  
-
----
-
-## 📫 Contate-me em:
-
-<div style="display: flex; gap: "10px"; align-items: center;">
-  <a href="mailto:lucasdeoliveirasimoes@hotmail.com" target="_blank">
-    <img height="30" width="30" src="https://img.icons8.com/?size=100&id=13640&format=png&color=000000" alt="Outlook"/>
-  </a>
-
-  <a href="https://www.linkedin.com/in/lucasosimoes/" target="_blank">
-    <img height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg" alt="LinkedIn"/>
-  </a>
-
-  <a href="https://discord.gg/v28TSVBb" target="_blank">
-    <img height="30" width="30" src="https://img.icons8.com/?size=100&id=30998&format=png&color=000000" alt="Discord"/>
-  </a>
-
-  <a href="https://github.com/LOSimoes" target="_blank">
-    <img height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub"/>
-  </a>
-
-</div>
-
----
-
-## 📊 GitHub Stats
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=LOSimoes&show_icons=true&theme=swift"/>
-
-## 🌐 Meu LinkedIn e Redes Sociais
-
-<div>
-  <a href="https://www.linkedin.com/in/lucasosimoes/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  <a href = "mailto:lucasdeoliveirasimoes@hotmail.com"><img src="https://img.shields.io/badge/Microsoft_Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" target="_blank"></a>
-  <a href="https://discord.gg/v28TSVBb" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a>
-  <a href="https://www.instagram.com/lucasosimoes95/" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href="https://pt.stackoverflow.com/users/437321/lucasosimoes" target="_blank"><img src="https://img.shields.io/badge/Stack_Overflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white" target="_blank"></a>
-</div>
-
-##
+</details>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LOSimoes/LOSimoes/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LOSimoes/LOSimoes/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/LOSimoes/LOSimoes/output/github-contribution-grid-snake.svg">
+  <img alt="Animação do calendário de contribuições no GitHub" src="https://raw.githubusercontent.com/LOSimoes/LOSimoes/output/github-contribution-grid-snake.svg">
 </picture>
-
-
-
